@@ -1,0 +1,10 @@
+﻿{
+  "ApiSettings": {
+    //"BaseUrl": "http://192.168.1.24:5206/api/",
+    "BaseUrl": "https://portal.frutadivina.pt/api/",
+    "DevUrl": "https://portaldesenvolvimento.frutadivina.local/api/",
+    "Issuer": "portal.frutadivina.pt",
+    "Audience": "frutadivina.local",
+    "PublicKey": "FrutaDivinaAuthEngine.Resources.portal_public_key.pem"
+  }
+}
